@@ -484,11 +484,4 @@ Pengujian dilakukan untuk memastikan fitur REST API dan Fetch API pada pengelola
 
    ![Pengujian keamanan tampilan XSS](screenshots/api_xss_2.png)
 
-1. Endpoint GET berhasil mengambil data artikel dari database.
-2. Endpoint POST berhasil menerima dan menyimpan data artikel.
-3. Fetch API dapat menampilkan daftar artikel secara dinamis.
-4. Fetch API dapat mengirimkan data artikel tanpa memuat ulang halaman.
-5. Validasi input dan pembatasan akses API berjalan sesuai ketentuan.
-6. Data artikel berhasil tersimpan dan ditampilkan kembali dari database.
-
 Hasil pengujian menunjukkan bahwa integrasi REST API dan Fetch API pada pengelolaan artikel telah berjalan sesuai kebutuhan. Fitur yang dikembangkan dapat mengambil, mengirim, dan menampilkan data artikel melalui komunikasi JSON antara frontend dan backend.
